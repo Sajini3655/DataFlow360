@@ -1,4 +1,4 @@
-dbt-core==1.12.7
+dbt-core==1.12.8
 dbt-postgres==1.11.0
 fastapi==0.165.0
 uvicorn==0.54.0
